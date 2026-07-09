@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pioneer Learning Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Pioneer Learning Hub</h1>
+    <p>Learn English | Earn Skills | Build Future</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#register">Register</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Start Learning English Today</h2>
+    <p>Join 100+ students already improving</p>
+    <a href="https://wa.me/923000000000?text=I%20want%20to%20join%20course" class="btn">Join Now</a>
+</section>
+
+<!-- COURSES -->
+<section id="courses" class="courses">
+    <h2>Our Paid Courses</h2>
+
+    <div class="card">
+        <h3>Spoken English</h3>
+        <p>Fee: Rs 3000</p>
+        <button onclick="buyCourse('Spoken English')">Buy Now</button>
+    </div>
+
+    <div class="card">
+        <h3>Grammar Course</h3>
+        <p>Fee: Rs 2000</p>
+        <button onclick="buyCourse('Grammar Course')">Buy Now</button>
+    </div>
+
+    <div class="card">
+        <h3>IELTS Course</h3>
+        <p>Fee: Rs 5000</p>
+        <button onclick="buyCourse('IELTS Course')">Buy Now</button>
+    </div>
+</section>
+
+<!-- REGISTER -->
+<section id="register" class="register">
+    <h2>Student Registration</h2>
+
+    <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Phone Number" required>
+        <button type="submit">Register</button>
+    </form>
+
+    <p id="msg"></p>
+</section>
+
+<!-- YOUTUBE -->
+<section class="youtube">
+    <h2>Watch Free Classes</h2>
+    <iframe width="300" height="200"
+    src="https://www.youtube.com/embed/dQw4w9WgXcQ">
+    </iframe>
+</section>
+
+<!-- PAYMENT -->
+<section class="payment">
+    <h2>Payment Method</h2>
+    <p>Send Fee via EasyPaisa / JazzCash:</p>
+    <p><b>0300-0000000</b></p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>WhatsApp: 0300-0000000</p>
+    <p>Email: example@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Pioneer Learning Hub</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
