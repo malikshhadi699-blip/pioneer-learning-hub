@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+header {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background: #1976d2;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.hero {
+    background: linear-gradient(#2196f3, #21cbf3);
+    color: white;
+    text-align: center;
+    padding: 60px;
+}
+
+.btn {
+    background: orange;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.courses {
+    text-align: center;
+    padding: 40px;
+}
+
+.card {
+    display: inline-block;
+    background: #f4f4f4;
+    padding: 20px;
+    margin: 10px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    background: #0d47a1;
+    color: white;
+    border: none;
+}
+
+.register {
+    text-align: center;
+    padding: 30px;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 250px;
+}
+
+.youtube {
+    text-align: center;
+    padding: 30px;
+}
+
+.payment {
+    text-align: center;
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
